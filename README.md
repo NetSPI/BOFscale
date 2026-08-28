@@ -91,12 +91,14 @@ dist/
 │   ├── tailscaled.exe                # Standalone tailscaled for attack VM
 │   ├── tailscale.exe                 # Standalone tailscale CLI for attack VM
 │   ├── tailscaled                    # Linux tailscaled binary
+│   ├── tailscale                    # Linux tailscale client binary
 │   └── wintun.dll                    # WinTun driver (bundled)
 ├── x86/
 │   ├── beacon.dll
 │   ├── tailscaled.exe
 │   ├── tailscale.exe
 │   ├── tailscaled
+│   ├── tailscale
 │   └── wintun.dll
 └── ost/
     ├── tailscale_ost_bof.s1.py       # Outflank Stage1 integration
